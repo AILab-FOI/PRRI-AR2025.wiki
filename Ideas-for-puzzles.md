@@ -1,4 +1,4 @@
-🔺 Izazov 1: Tri simbola jedne civilizacije
+# 🔺 Izazov 1: Tri simbola jedne civilizacije
 3D predmeti na stolu:
 
 Rem ili Roul – mala figura osnivača Rima → R
@@ -21,7 +21,7 @@ M = Mozaik
 
 🗝️ Rješenje: RIM
 
-🚗 Izazov 2: Kotači vremena
+# 🚗 Izazov 2: Kotači vremena
 3D markeri:
 
 Bicikl – 2 kotača
@@ -49,7 +49,7 @@ Ovaj izum, koji su stari narodi usavršili prije tisuća i tisuća godina, omogu
 Svako od tih vozila ima određeni broj.
 Broj na svakom vozilu pomnoži, i otkrit ćeš šifru."
 
-🏺 Izazov 3: Čuvar vječnosti
+# 🏺 Izazov 3: Čuvar vječnosti
 3D predmeti:
 
 Maska faraona
