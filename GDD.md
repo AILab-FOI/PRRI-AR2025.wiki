@@ -161,7 +161,7 @@ Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana,
 - **GitHub repozitorij:** Dokumentacija, izvorni kod i resursi igre.
 - **Itch.io stranica:** Igra s opisom, slikama i promotivnim materijalima.
 - **Prezentacija:** Završno izlaganje s demonstracijom igre.
-- **GDD dokument:** Detaljna dizajnerska dokumentacija igre.
+- **GDD dokument:** Detaljna dokumentacija igre.
 
 ---
 
@@ -184,7 +184,7 @@ Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana,
 ### Reference
 
 - Inspiracija: *The Room* (Fireproof Games), *Outer Wilds*, *Doctor Who*, *Chrono Trigger*.
-- Tehničke osnove: AR.js, Three.js, GitHub, Blender.
+- Tehničke osnove: AR.js, Three.js, GitHub.
 
 ### Rječnik
 
