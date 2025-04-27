@@ -138,6 +138,9 @@ Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana,
 - Stabilna internetska veza za učitavanje modela i pokretanje aplikacije.
 - Suvremen preglednik s podrškom za WebXR (Chrome, Firefox, Safari).
 
+### Mrežni sloj
+- Aplikacija koristi Websockete za lobby sustav i praćenje broja igraća unutar igre
+
 ---
 
 ## 9. Plan razvoja
@@ -196,3 +199,5 @@ Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana,
 
 - 21.03.2025. – Inicijalna verzija GDD dokumenta
 - 10.04.2025. – GDD dodan na GitHub
+- 19.04.2025. - Dodana glazba na početnu stranicu
+- 27.04.2025. - Spajanje više igraća u igru (lobby) uz pomoć websocketa
