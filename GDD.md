@@ -44,11 +44,17 @@ Ljubitelji escape room igara, znanstvene fantastike, povijesti i AR tehnologije.
 - Interakcija s elementima unutar igre putem dodirnog sučelja ili kontrole pogleda.
 - Logičke zagonetke temeljene na vremenskoj povezanosti povijesnih događaja.
 
+### Zagonetke
+
+Zagonetke su napravljene tako da svaki od 7 artefakta u igri ima jednu pridrženu zagonetku koju igrači moraju riješiti kako bi mogli nastaviti sa igrom. Zagonetke se sastoje od teksta i/ili slike, te kako bi ih se riješilo igrači moraju upisati točan odgovor. Svaka zagonetka mora biti tematski relevantna za artefakt (piramida iz gize npr ima kao zagonetku dešifriranje hijeroglifa) kako bi igra imala smislenu i konzistentnu temu putovanja kroz vrijeme i kako bismo imali raznolike vrste zagonetki. ZAGONETKE NE SMIJU BITI TIPA TRIVIA. Ne želimo da se igra svodi na to tko kakve činjenice zna, ovo je escape room a ne Potjera. Ako bi igrači znali trivia pitanje, ta zagonetka nema puno smisla jer to netko ili zna ili ne zna, ne može se "otkriti" riješenje. Sve zagonetke moraju biti osmišljene na način da se elemnti trivie inkorporiraju:
+A) Ne kao glavno riješenje zagonetke
+B) Na način da i oni koji nisu znali taj dio trivije prije ga mogu otkriti iz same zagonetke bez upotrebe vanjskih izvora.
+
 ### Progresija igre
 
-- Igra traje 60 minuta.
+- Igra traje 10 minuta.
 - Igrači moraju riješiti niz povezanih zagonetki kako bi vratili artefakte u pravilni redoslijed.
-- Pogrešan redoslijed resetira vrijeme za određeni segment igre, dok točan redoslijed otključava nove informacije.
+- Redoslijed je unaprijed određen, te ukazan preko slika markera koji su potrebni za skeniranje
 
 ### Izazovi i nagrade
 
