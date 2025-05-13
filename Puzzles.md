@@ -33,11 +33,14 @@ Image:<br>
 ![Image](https://github.com/user-attachments/assets/c7888cd2-fb29-4478-bd55-0eb37bb69d6d)<br>
 Answer: East<br>
 <br><br>
-
-5. zagonetka azija
-Answer the riddle.
-
-Answer: Water
+Riddle #5<br>
+Object: Statue from Ancient Asia<br>
+Internal name: "zagonetka azija"<br>
+Text: Answer the riddle.<br>
+Image:<br>
+![Image](https://github.com/user-attachments/assets/c4b1140e-5c71-4dda-8178-c356c247ae7d)<br>
+Answer: Water<br>
+<br><br>
 
 6. zagonetka ww2
 Which color represents the wire that doesn't connect to the bomb?
