@@ -22,19 +22,17 @@ Image:<br>
 ![Image](https://github.com/user-attachments/assets/c987cd72-1901-407b-9e89-d64383e6fec0)<br>
 Answer: DCCLIII, 753<br>
 <br><br>
-
-3. zagonetka rim
-The sum of all three make the beginnings of a great civilization.
-
-Answer: DCCLIII, 753
-
-4. zagonetka srednjovjekovna
-In tret'rous dungeons of illusion, one wilt not loseth thi'r way,
-from facing the tret'rous south, t is imp'rative f'r thee to he'd these w'rds:
-three steps one shalt taketh, turneth the side of c'rrectness.  One shalt doth yond again
-at the endeth of the c'rrid'r.  Then, only steps which art hath left art ones which art hath left: of which th're art three.  Aft'r all thy eff'rts, bef're thee shouldst beest the doth'r to escapeth.  Which direction might not but thee visage to beest in front of t?
-
-Answer: East
+Riddle #4<br>
+Object: Medieval Cross<br>
+Internal name: "zagonetka srednjovjekovna"<br>
+Text: In tret'rous dungeons of illusion, one wilt not loseth thi'r way,<br>
+from facing the tret'rous south, t is imp'rative f'r thee to he'd these w'rds:<br>
+three steps one shalt taketh, turneth the side of c'rrectness.  One shalt doth yond again<br>
+at the endeth of the c'rrid'r.  Then, only steps which art hath left art ones which art hath left: of which th're art three.  Aft'r all thy eff'rts, <br>bef're thee shouldst beest the doth'r to escapeth.  Which direction might not but thee visage to beest in front of t?<br>
+Image:<br>
+![Image](https://github.com/user-attachments/assets/c7888cd2-fb29-4478-bd55-0eb37bb69d6d)<br>
+Answer: East<br>
+<br><br>
 
 5. zagonetka azija
 Answer the riddle.
