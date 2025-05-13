@@ -14,10 +14,14 @@ Image:<br>
 ![Image](https://github.com/user-attachments/assets/8552d3e1-3078-4b53-9a7b-3e7b8eaca082)<br>
 Answer: 5, Five<br>
 <br><br>
-2. zagonetka egipat
-Heed the instructions written on the scroll.
-
-Answer: 5, Five
+Riddle #3<br>
+Object: Roman Statue<br>
+Internal name: "zagonetka rim"<br>
+Text: The sum of all three make the beginnings of a great civilization.<br>
+Image:<br>
+![Image](https://github.com/user-attachments/assets/c987cd72-1901-407b-9e89-d64383e6fec0)<br>
+Answer: DCCLIII, 753<br>
+<br><br>
 
 3. zagonetka rim
 The sum of all three make the beginnings of a great civilization.
