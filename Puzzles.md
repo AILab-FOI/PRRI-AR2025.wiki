@@ -3,6 +3,7 @@ Object: Isaac Newton's Apple
 Internal name: "zagonetka jabuka"
 Text:How many Newtons did the apple hit Isaac Newton with on the head according to this recreation?
 Image:
+![](https://drive.google.com/file/d/1sRxQJBbQ2eV1eQAYAzoU6_gnZnHi0Go9/view?usp=sharing)
 Answer: 35, Thirty Five
 
 2. zagonetka egipat
