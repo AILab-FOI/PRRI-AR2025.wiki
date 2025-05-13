@@ -41,8 +41,11 @@ Image:<br>
 ![Image](https://github.com/user-attachments/assets/c4b1140e-5c71-4dda-8178-c356c247ae7d)<br>
 Answer: Water<br>
 <br><br>
-
-6. zagonetka ww2
-Which color represents the wire that doesn't connect to the bomb?
-
-Answer: Blue
+Riddle #6<br>
+Object: Object from the World War<br>
+Internal name: "zagonetka ww2"<br>
+Text: Which color represents the wire that doesn't connect to the bomb?<br>
+Image:<br>
+![Image](https://github.com/user-attachments/assets/83223504-0f78-4906-a920-335c0e7d1aec)<br>
+Answer: Blue<br>
+<br><br>
