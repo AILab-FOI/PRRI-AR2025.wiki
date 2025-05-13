@@ -1,72 +1,34 @@
-# 🔺 Izazov 1: Tri simbola jedne civilizacije
-3D predmeti na stolu:
+Riddle #1
+Object: Isaac Newton's Apple
+Internal name: "zagonetka jabuka"
+Text:How many Newtons did the apple hit Isaac Newton with on the head according to this recreation?
+Image:
+Answer: 35, Thirty Five
 
-Rem ili Roul – mala figura osnivača Rima → R
+2. zagonetka egipat
+Heed the instructions written on the scroll.
 
-Karta Italije – 3D prikaz Apeninskog poluotoka → I
+Answer: 5, Five
 
-Mač ratnika – minijatura rimskog mača → M
+3. zagonetka rim
+The sum of all three make the beginnings of a great civilization.
 
-🔤 Početna slova:
+Answer: DCCLIII, 753
 
-R = Rimski vojnik
+4. zagonetka srednjovjekovna
+In tret'rous dungeons of illusion, one wilt not loseth thi'r way,
+from facing the tret'rous south, t is imp'rative f'r thee to he'd these w'rds:
+three steps one shalt taketh, turneth the side of c'rrectness.  One shalt doth yond again
+at the endeth of the c'rrid'r.  Then, only steps which art hath left art ones which art hath left: of which th're art three.  Aft'r all thy eff'rts, bef're thee shouldst beest the doth'r to escapeth.  Which direction might not but thee visage to beest in front of t?
 
-I = Italija
+Answer: East
 
-M = Mozaik
+5. zagonetka azija
+Answer the riddle.
 
-📜 Uputa za igrače:
+Answer: Water
 
-“Tri stvari, jedna civilizacija. Njihova početna slova vode te do srca ______ Carstva.”
+6. zagonetka ww2
+Which color represents the wire that doesn't connect to the bomb?
 
-🗝️ Rješenje: RIM
-
-# 🚗 Izazov 2: Kotači vremena
-3D markeri:
-
-Bicikl – 2 kotača
-
-Auto – 4 kotača
-
-Autobus – 4 kotača 
-
-Kamion – 6 kotača
-
-Dodat još zbunjujuće markere kako rjesenje ne bi bilo pre lagano npr brod gliser i sl.
-
-🧠 Zadatak:
-Pomnoži broj kotača svih vozila koji imaju jasno prikazane kotače.
-
-📐 Izračun:
-2 × 4 × 2 × 6 = 96
-
-🔐 Lozinka: 96
-
-📜 Uputa za igrače:
-
-"Vozila ne bi se kretala da nije bilo jednog izuma.
-Ovaj izum, koji su stari narodi usavršili prije tisuća i tisuća godina, omogućio je razvoj prijevoza kakvog mi danas poznajemo.
-Svako od tih vozila ima određeni broj.
-Broj na svakom vozilu pomnoži, i otkrit ćeš šifru."
-
-# 🏺 Izazov 3: Čuvar vječnosti
-3D predmeti:
-
-Maska faraona
-
-Zlatni nakit
-
-Kamen s hijeroglifima
-
-Mini piramida
-
-📜 Uputa za igrače:
-
-"On je tu da štiti, čuva, a ipak nikada ne govori.
-Oblači se u blato i zlato, a oblik mu je jednostavan, ali snaga koju nosi je ogromna.
-Skrivene su u njemu povijesti koje traju tisućama godina.
-Nema vrata, ali je uvijek zaključan.
-Njegovo postojanje nije samo fizičko; u njemu je sačuvan svijet koji nikada ne nestaje.
-Iz njega nikad ne izlazi ono što je ušlo, a nitko ne zna što je unutra dok se ne otkrije."
-
-🗝️ Rješenje: Sarkofag
+Answer: Blue
