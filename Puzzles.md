@@ -1,10 +1,10 @@
 Riddle #1<br>
 Object: Isaac Newton's Apple<br>
 Internal name: "zagonetka jabuka"<br>
-Text:How many Newtons did the apple hit Isaac Newton with on the head according to this recreation?<br>
+Text: How many Newtons did the apple hit Isaac Newton with on the head according to this recreation?<br>
 Image:
 ![](https://drive.google.com/file/d/1sRxQJBbQ2eV1eQAYAzoU6_gnZnHi0Go9/view?usp=sharing)<br>
-Answer: 35, Thirty Five
+Answer: 35, Thirty Five<br>
 
 2. zagonetka egipat
 Heed the instructions written on the scroll.
