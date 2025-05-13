@@ -5,7 +5,7 @@ Text: How many Newtons did the apple hit Isaac Newton with on the head according
 Image:<br>
 ![Image](https://github.com/user-attachments/assets/f3c1705b-6dc4-4fd4-abce-3512ec8955fd)<br>
 Answer: 35, Thirty Five<br>
-
+<br>
 Riddle #2<br>
 Object: Great Pyramid of Giza<br>
 Internal name: "zagonetka egipat"<br>
@@ -13,7 +13,7 @@ Text: Heed the instructions written on the scroll.<br>
 Image:<br>
 ![Image](https://github.com/user-attachments/assets/8552d3e1-3078-4b53-9a7b-3e7b8eaca082)<br>
 Answer: 5, Five<br>
-
+<br>
 2. zagonetka egipat
 Heed the instructions written on the scroll.
 
