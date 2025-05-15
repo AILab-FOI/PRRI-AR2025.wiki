@@ -4,7 +4,7 @@ Internal name: "zagonetka jabuka"<br>
 Text: How many Newtons did the apple hit Isaac Newton with on the head according to this recreation?<br>
 Image:<br>
 ![Image](https://github.com/user-attachments/assets/f3c1705b-6dc4-4fd4-abce-3512ec8955fd)<br>
-Answer: 35, Thirty Five<br>
+Answer: 35, Thirty Five, Thirty five, thirty five<br>
 <br><br>
 Riddle #2<br>
 Object: Great Pyramid of Giza<br>
@@ -12,7 +12,7 @@ Internal name: "zagonetka egipat"<br>
 Text: Heed the instructions written on the scroll.<br>
 Image:<br>
 ![Image](https://github.com/user-attachments/assets/8552d3e1-3078-4b53-9a7b-3e7b8eaca082)<br>
-Answer: 5, Five<br>
+Answer: 5, Five, five<br>
 <br><br>
 Riddle #3<br>
 Object: Roman Statue<br>
@@ -20,7 +20,7 @@ Internal name: "zagonetka rim"<br>
 Text: The sum of all three make the beginnings of a great civilization.<br>
 Image:<br>
 ![Image](https://github.com/user-attachments/assets/c987cd72-1901-407b-9e89-d64383e6fec0)<br>
-Answer: DCCLIII, 753<br>
+Answer: DCCLIII, 753, seven hundred fifty-three, seven hundred fifty three, Seven hundred fifty-three, Seven hundred fifty three, Seven Hundred Fifty-Three, Seven Hundred Fifty Three<br>
 <br><br>
 Riddle #4<br>
 Object: Medieval Cross<br>
