@@ -31,7 +31,7 @@ three steps one shalt taketh, turneth the side of c'rrectness.  One shalt doth y
 at the endeth of the c'rrid'r.  Then, only steps which art hath left art ones which art hath left: of which th're art three.  Aft'r all thy eff'rts, <br>bef're thee shouldst beest the doth'r to escapeth.  Which direction might not but thee visage to beest in front of t?<br>
 Image:<br>
 ![Image](https://github.com/user-attachments/assets/c7888cd2-fb29-4478-bd55-0eb37bb69d6d)<br>
-Answer: East<br>
+Answer: East, east<br>
 <br><br>
 Riddle #5<br>
 Object: Statue from Ancient Asia<br>
@@ -39,7 +39,7 @@ Internal name: "zagonetka azija"<br>
 Text: Answer the riddle.<br>
 Image:<br>
 ![Image](https://github.com/user-attachments/assets/c4b1140e-5c71-4dda-8178-c356c247ae7d)<br>
-Answer: Water<br>
+Answer: Water, water<br>
 <br><br>
 Riddle #6<br>
 Object: Object from the World War<br>
@@ -47,5 +47,5 @@ Internal name: "zagonetka ww2"<br>
 Text: Which color represents the wire that doesn't connect to the bomb?<br>
 Image:<br>
 ![Image](https://github.com/user-attachments/assets/83223504-0f78-4906-a920-335c0e7d1aec)<br>
-Answer: Blue<br>
+Answer: Blue, blue<br>
 <br><br>
