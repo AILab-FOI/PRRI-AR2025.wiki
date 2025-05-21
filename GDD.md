@@ -28,7 +28,7 @@ Ovaj dokument pruža cjelovit pregled igre *Escape Room – Time Travel Experien
 Igrači se nalaze na brodu *Insight*, svemirskoj letjelici opremljenoj tehnologijom putovanja kroz vrijeme. Cilj im je vratiti povijesne artefakte u njihove izvorne točke u vremenu i spriječiti kolaps stvarnosti.  
 
 **Jedinstvenost:**  
-Escape Room koristi AR tehnologiju i vremenski put kroz interaktivne zagonetke koje povezuju prošlost i budućnost. Igra kombinira retrofuturističku estetiku s edukativnim elementima i pritiskom vremenskog ograničenja (60 minuta do kolapsa stvarnosti).  
+Escape Room koristi AR tehnologiju i kroz interaktivne zagonetke simulira put kroz vrijeme. Igra kombinira retrofuturističku estetiku s edukativnim elementima i pritiskom vremenskog ograničenja (30 minuta do kolapsa stvarnosti).  
 
 **Ciljna publika:**  
 Ljubitelji escape room igara, znanstvene fantastike, povijesti i AR tehnologije. Igra je namijenjena korisnicima svih dobnih skupina koji uživaju u timskom rješavanju zagonetki i izazovima.
@@ -39,14 +39,16 @@ Ljubitelji escape room igara, znanstvene fantastike, povijesti i AR tehnologije.
 
 ### Osnovne mehanike igre
 
+Unutar osnovnih mehanika igre koje se događaju van sessiona postoje i logika sessiona. To jest, mehanika lobbija i admina. Igrači se pridruže lobbiju kako bih igrali igru. Prvi koji se pridruži je admin, on može kickati ostale igrače i odlučuje kada počinje igra.
+
+Mehanike unutar sessiona (tokom glavne igre) uključuju:
 - Prepoznavanje AR markera pomoću kamere.
 - Prikaz 3D modela povijesnih artefakata.
-- Interakcija s elementima unutar igre putem dodirnog sučelja ili kontrole pogleda.
-- Logičke zagonetke temeljene na vremenskoj povezanosti povijesnih događaja.
-
+- Tajmer koji je stalno prisutan i stvara pritisak
+- Logičke zagonetke temeljene na tematici skeniranog artefakta
 ### Zagonetke
 
-Zagonetke su napravljene tako da svaki od 7 artefakta u igri ima jednu pridrženu zagonetku koju igrači moraju riješiti kako bi mogli nastaviti sa igrom. Zagonetke se sastoje od teksta i/ili slike, te kako bi ih se riješilo igrači moraju upisati točan odgovor. Svaka zagonetka mora biti tematski relevantna za artefakt (piramida iz gize npr ima kao zagonetku dešifriranje hijeroglifa) kako bi igra imala smislenu i konzistentnu temu putovanja kroz vrijeme i kako bismo imali raznolike vrste zagonetki. ZAGONETKE NE SMIJU BITI TIPA TRIVIA. Ne želimo da se igra svodi na to tko kakve činjenice zna, ovo je escape room a ne Potjera. Ako bi igrači znali trivia pitanje, ta zagonetka nema puno smisla jer to netko ili zna ili ne zna, ne može se "otkriti" riješenje. Sve zagonetke moraju biti osmišljene na način da se elemnti trivie inkorporiraju:<br>
+Zagonetke su napravljene tako da svaki od 6 artefakta u igri ima jednu pridrženu zagonetku koju igrači moraju riješiti kako bi mogli nastaviti sa igrom. Zagonetke se sastoje od teksta i/ili slike, te kako bi ih se riješilo igrači moraju upisati točan odgovor. Svaka zagonetka mora biti tematski relevantna za artefakt (piramida iz gize npr ima kao zagonetku dešifriranje hijeroglifa) kako bi igra imala smislenu i konzistentnu temu putovanja kroz vrijeme i kako bismo imali raznolike vrste zagonetki. ZAGONETKE NE SMIJU BITI TIPA TRIVIA. Ne želimo da se igra svodi na to tko kakve činjenice zna, ovo je escape room a ne Potjera. Ako bi igrači znali trivia pitanje, ta zagonetka nema puno smisla jer to netko ili zna ili ne zna, ne može se "otkriti" riješenje. Sve zagonetke moraju biti osmišljene na način da se elemnti trivie inkorporiraju:<br>
 A) Ne kao glavno riješenje zagonetke<br>
 B) Na način da i oni koji nisu znali taj dio trivije prije ga mogu otkriti iz same zagonetke bez upotrebe vanjskih izvora.<br>
 
