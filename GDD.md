@@ -209,3 +209,4 @@ Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana,
 - 27.04.2025. - Spajanje više igraća u igru (lobby) uz pomoć websocketa
 - 07.05.2025. - Dodane stranice zagonetka i level select za zagonetke.
 - 14.05.2025. - Dodane stranice za gubitak i pobjedu igre i popratna glazba za njih.
+- 19.05.2025. - Implementirane sve Zagonetke i njihova logika.
