@@ -173,7 +173,7 @@ Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana,
 | Niko Ivanić | Programer, Dizajner | Implementacija AR mehanika, razvoj koda. Dizajn korisničkog sučelja. |
 | Simone Jurcan | Programer, Tester | Funkcionalnosti igre, prikaz 3D modela |
 | Špiro Pravdić | Dizajner | Vizualni identitet, dizajn sučelja |
-| Tin Barbarić | Zvuk i glazba, Dizajner | Obrada zvukova i glazbena kompozicija |
+| Tin Barbarić | Programer, Tester | Implementacija AR mehanika, razvoj koda i prijava grešaka|
 | Matej Jurić | Tester, Programer | Otkrivanje i prijava grešaka |
 | Marko Ivić | Programer, Zvuk i Glazba, Tester| Otkrivanje i prijava grešaka. Osmišljanje i razvoj priče escape room-a. Zagonetke. Planiranje. Obrada zvukova i glazbena kompozicija |
 
