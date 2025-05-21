@@ -8,6 +8,6 @@ From the ship, they were able to locate important historical artifacts that chan
 
 An alien race known as the Ruxians sought the time travel technology for themselves and attacked the Insight. Most of the scientists were killed before the Ruxian forces were repelled, and with them died the knowledge of how to return the artifacts to their exact points in history. The ship’s systems were designed in such a way that the Ruxians wouldn’t be able to understand or manipulate them, and all data backups were deleted for safety.
 
-Now, the historical artifacts remain on board—miniaturized and stored in glass containers—and history is rapidly unraveling as a result. The very fabric of the universe is coming undone. Only one hour remains before reality collapses completely.
+Now, the historical artifacts remain on board—miniaturized and stored in glass containers—and history is rapidly unraveling as a result. The very fabric of the universe is coming undone. Only half an hour remains before reality collapses completely.
 
-A team of players, with the remote guidance of one of the surviving scientists, has been sent to the Insight to uncover the secrets of its security systems and return all artifacts to their rightful place in time—before it's too late.
+A team of players, with the remote guidance of the scanner technology of one of the surviving scientists, has been sent to the Insight to uncover the secrets of its security systems and return all artifacts to their rightful place in time—before it's too late.
