@@ -136,7 +136,7 @@ Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana,
 - Suvremen preglednik s podrškom za WebXR (Chrome, Firefox, Safari).
 
 ### Mrežni sloj
-- Aplikacija koristi Websockete za lobby sustav i praćenje broja igraća unutar igre
+- Aplikacija koristi Websockete za lobby sustav i praćenje broja igrača unutar igre
 
 ---
 
