@@ -184,7 +184,7 @@ Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana,
 | Špiro Pravdić | Dizajner | Vizualni identitet, dizajn sučelja |
 | Tin Barbarić | Zvuk i glazba, Dizajner | Obrada zvukova i glazbena kompozicija |
 | Matej Jurić | Tester, Programer | Otkrivanje i prijava grešaka |
-| Marko Ivić | Programer, Zvuk i Glazba, Tester| Otkrivanje i prijava grešaka. Osmišljanje i razvoj priče escape room-a |
+| Marko Ivić | Programer, Zvuk i Glazba, Tester| Otkrivanje i prijava grešaka. Osmišljanje i razvoj priče escape room-a. Zagonetke. Planiranje |
 
 ---
 
