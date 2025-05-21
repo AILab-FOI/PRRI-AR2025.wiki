@@ -54,22 +54,21 @@ B) Na način da i oni koji nisu znali taj dio trivije prije ga mogu otkriti iz s
 
 ### Progresija igre
 
-- Igra traje 10 minuta.
-- Igrači moraju riješiti niz povezanih zagonetki kako bi vratili artefakte u pravilni redoslijed.
-- Redoslijed je unaprijed određen, te ukazan preko slika markera koji su potrebni za skeniranje
+- Igra traje 30 minuta.
+- Igrači moraju riješiti niz povezanih zagonetki kako bi vratili artefakte u njihove originalne točke u povijesti.
+- Redoslijed je unaprijed određen, igrači pristupaju artefaktima preko "level select" ekrana
 
 ### Izazovi i nagrade
 
-- Svaka zagonetka donosi novi dio narativa.
-- Uspješno vraćeni artefakti stabiliziraju vremensku liniju.
-- Završetak igre s točnim redoslijedom rezultira spašavanjem stvarnosti.
+- Svaka riješena zagonetka otvara sljedeću.
+- Uspješno vraćeni artefakti stabiliziraju vremensku liniju u narativu
+- Završetak igre rezultira spašavanjem stvarnosti.
 
 ### Sučelje i korisničko iskustvo (UI/UX)
 
 - Retro-futuristički dizajn inspiriran znanstvenofantastičnim filmovima iz 80-ih.
 - Minimalistički HUD s naglaskom na atmosferu broda *Insight*.
 - Jasno označene kontrole i intuitivna navigacija kroz scene.
-- Interaktivni elementi reagiraju na korisnikove pokrete i dodire.
 
 ---
 
@@ -77,19 +76,13 @@ B) Na način da i oni koji nisu znali taj dio trivije prije ga mogu otkriti iz s
 
 ### Narativ
 
-Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana, vanzemaljske rase koja je željela iskoristiti tehnologiju putovanja kroz vrijeme. Artefakti koji su uklonjeni iz povijesti počinju destabilizirati vremensku liniju. Tim igrača mora uz pomoć preživjelog znanstvenika vratiti sve artefakte i spasiti stvarnost.
+Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana, vanzemaljske rase koja je željela iskoristiti tehnologiju putovanja kroz vrijeme. Artefakti koji su uklonjeni iz povijesti počinju destabilizirati vremensku liniju. Tim igrača mora uz pomoć tehnologije preživjelog znanstvenika vratiti sve artefakte i spasiti stvarnost.
 
 ### Postavke svijeta
 
 - Igra se odvija isključivo na brodu *Insight*.
-- Okruženje je zatvoreno, ali bogato detaljima iz prošlih povijesnih epoha.
-- Tehnička atmosfera s hologramima, pokvarenim sustavima i sigurnosnim preprekama.
-
-### Likovi
-
-- **Preživjeli znanstvenik (glasovni vodič):** Vodi igrače kroz sustave broda.
-- **Ruxiani (pozadinska prijetnja):** Ne pojavljuju se direktno, ali njihovo prisustvo se osjeća.
-- **Igrači:** Uloga putnika kroz vrijeme s misijom spašavanja svijeta.
+- Okruženje je zatvoreno, sadrži povijesne artefakte kojima se može pristupiti skenerima
+- Tehnička atmosfera s skenerima, pokvarenim sustavima i klaustrofobičnim ugođajem.
 
 ---
 
@@ -102,29 +95,25 @@ Godina je nepoznata. Svemirski brod *Insight* napušten je nakon napada Ruxiana,
 
 ### Dizajn likova i objekata
 
-- AR prikazi artefakata: detaljni 3D modeli poznatih povijesnih predmeta (kompas Magellana, Tesla zavojnica, itd.).
-- Sučelje s naglaskom na funkcionalnost, ali s nostalgičnim vizualima (CRT efekti, stari tip fontova, svjetlosne animacije).
+- AR prikazi artefakata: 2D slike i 3D modeli povijesnih predmeta od kojih svaki predstavlja jedan vremenski period (jabuka koja je pala na glavu Isaaca Newtona, Piramida iz Gize, Kipić iz drevne azije, itd.).
+- Sučelje s naglaskom na funkcionalnost, ali i koje naglašava astetiku retrofuturisma i priče (gdje se brod Insight često pojavljuje u pozadini)
+- Pozadinska slika se mijenja ovisno o dobrom ili lošem završetku, gdje prikazuje posljedice oba završetka
 
 ### Dizajn okružja
 
-- Prostorije broda dizajnirane kao zasebne tematske sobe (laboratorij, arhiv, kontrolna soba).
-- Svaka soba sadrži zagonetku povezanu s određenim vremenskim periodom.
+- Prostorije broda su direktno osmišljene kako bi se mogle prilagoditi bilo kakvom okruženju u pravom svijetu gdje se escape room održava
+- Okružje sadrži 6 artefakta (markera koje treba skenirati)
 
 ---
 
 ## 7. Zvuk i glazba
 
-### Zvučni efekti
-
-- Zvukovi otvaranja vrata, digitalnog sučelja, kvarova sustava.
-- Zvukovi interakcije s AR elementima (skeneri, hologrami).
-- Glavni glas naratora u ulozi znanstvenika.
-
 ### Glazba
 
-- **Naslovna tema:** Atmosferska glazba s elektronskim i orkestralnim elementima.
-- **Tema broda Insight:** Niska ambijentalna glazba koja stvara osjećaj izolacije.
-- **Dinamički elementi:** Glazba se mijenja prema napetosti u igri (više napetosti pri isteku vremena).
+- Naslovna tema: Atmosferska glazba s elektronskim i orkestralnim elementima.
+- Pozadinska glazba u Lobbiju: Spora abijentalna glazba koja postavlja atmnosferu prije igre
+- Game over jingle: Jingle koji se može čuti kada igrači izgube: naglašava osjećaj poraza
+- Victory jingle: Jingle koji se može čuti kada igrači pobijede: naglašava osjećaj pobjede
 
 ---
 
