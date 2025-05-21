@@ -1,5 +1,5 @@
 Riddle #1<br>
-Object: Isaac Newton's Apple<br>
+Object: Isaac Newton's Apple, LETTER A<br>
 Internal name: "zagonetka jabuka"<br>
 Text: How many Newtons did the apple hit Isaac Newton with on the head according to this recreation?<br>
 Image:<br>
@@ -7,7 +7,7 @@ Image:<br>
 Answer: 35, Thirty Five, Thirty five, thirty five<br>
 <br><br>
 Riddle #2<br>
-Object: Great Pyramid of Giza<br>
+Object: Great Pyramid of Giza, LETTER B<br>
 Internal name: "zagonetka egipat"<br>
 Text: Heed the instructions written on the scroll.<br>
 Image:<br>
@@ -15,7 +15,7 @@ Image:<br>
 Answer: 5, Five, five<br>
 <br><br>
 Riddle #3<br>
-Object: Roman Statue<br>
+Object: Roman Statue, LETTER C<br>
 Internal name: "zagonetka rim"<br>
 Text: The sum of all three make the beginnings of a great civilization.<br>
 Image:<br>
@@ -23,7 +23,7 @@ Image:<br>
 Answer: DCCLIII, 753, seven hundred fifty-three, seven hundred fifty three, Seven hundred fifty-three, Seven hundred fifty three, Seven Hundred Fifty-Three, Seven Hundred Fifty Three<br>
 <br><br>
 Riddle #4<br>
-Object: Medieval Cross<br>
+Object: Medieval Cross, LETTER D<br>
 Internal name: "zagonetka srednjovjekovna"<br>
 Text: In tret'rous dungeons of illusion, one wilt not loseth thi'r way,<br>
 from facing the tret'rous south, t is imp'rative f'r thee to he'd these w'rds:<br>
@@ -34,7 +34,7 @@ Image:<br>
 Answer: East, east<br>
 <br><br>
 Riddle #5<br>
-Object: Statue from Ancient Asia<br>
+Object: Statue from Ancient Asia, LETTER F<br>
 Internal name: "zagonetka azija"<br>
 Text: Answer the riddle.<br>
 Image:<br>
@@ -42,7 +42,7 @@ Image:<br>
 Answer: Water, water<br>
 <br><br>
 Riddle #6<br>
-Object: Object from the World War<br>
+Object: Object from the World War, KANJI (lambda)<br>
 Internal name: "zagonetka ww2"<br>
 Text: Which color represents the wire that doesn't connect to the bomb?<br>
 Image:<br>
